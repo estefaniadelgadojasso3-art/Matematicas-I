@@ -1,0 +1,3 @@
+# 22.
+
+Elegir 4 CDs distintos de 10: $\binom{10}{4}=210$.

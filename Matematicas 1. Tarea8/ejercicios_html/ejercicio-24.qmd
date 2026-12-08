@@ -1,0 +1,7 @@
+---
+# 24.
+
+Equipo de 9:
+
+   - 2 de Control y 7 de KAOS: $\binom{9}{2}\binom{19}{7}=36(50\,388)=1\,813\,968$.
+   - Al menos 1 de Control: total de equipos menos los que solo tienen agentes KAOS, $\binom{28}{9}-\binom{19}{9}=6\,814\,522$.

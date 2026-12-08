@@ -1,0 +1,4 @@
+
+# 36.
+
+Sea $x$ el número de personas que prefieren las tres comidas. Las que prefieren solo comida italiana son $120-60-75+x=x-15$, así que $x\ge15$. La unión contiene $120+210+220-60-75-100+x=315+x$ personas y no puede superar las 330 encuestadas; por tanto, $x\le15$. Así, $x=15$ personas prefieren las tres.

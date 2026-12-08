@@ -1,0 +1,3 @@
+# 47.
+
+No reciben ningún formato: $1000-(695+505-308)=108$. Solo electrónico: $505-308=197$.

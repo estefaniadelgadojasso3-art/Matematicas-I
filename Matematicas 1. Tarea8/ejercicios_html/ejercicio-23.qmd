@@ -1,0 +1,10 @@
+# 23.
+
+Separa la palabra en tres bloques de 6 letras. Sea $E_1$ el evento “hay una A en el primer bloque”, $E_2$ “hay una B en el segundo” y $E_3$ “hay una C en el tercero”. Por inclusión-exclusión, contando las distribuciones posibles de las 6 letras de cada tipo:
+
+   - Total sin restricciones: $18!/(6!)^3=17\,153\,136$.
+   - Palabras en un evento, por ejemplo $E_1$: $16\,299\,360$.
+   - Palabras en dos eventos, por ejemplo $E_1\cap E_2$: $15\,550\,543$.
+   - Palabras en los tres eventos: $14\,891\,501$.
+
+   Entonces las palabras permitidas son $17\,153\,136-3(16\,299\,360)+3(15\,550\,543)-14\,891\,501=15\,184$.

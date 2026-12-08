@@ -1,0 +1,6 @@
+# 31.
+
+Un conjunto de 3 elementos tiene $2^3=8$ subconjuntos posibles.
+
+   - (a) Para evitar cuatro copias, se pueden imprimir como máximo 3 de cada uno de los 8 subconjuntos: $8(4-1)=24$. Una más garantiza cuatro copias: **25 impresiones**.
+   - (b) Con 41 impresiones, al menos $\lceil41/8\rceil=6$ copias de algún subconjunto.

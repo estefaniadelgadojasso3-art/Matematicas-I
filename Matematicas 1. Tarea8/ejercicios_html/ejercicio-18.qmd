@@ -1,0 +1,7 @@
+# 18.
+
+Libros distintos:
+
+   - (a) Sin restricciones: $9!=362\,880$.
+   - (b) Matemáticas juntas y novelas juntas: $3!\,3!\,5!=4320$ (se ordenan tres bloques: los dos grupos y el libro de biología).
+   - (c) Novelas juntas: $5!\,5!=14\,400$ (se ordena el bloque de novelas y los otros cuatro libros).

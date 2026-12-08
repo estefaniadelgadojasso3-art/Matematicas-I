@@ -1,0 +1,7 @@
+# 12.
+
+Cuatro lanzamientos de dado:
+
+   - Secuencias: $6^4=1296$.
+   - Solo números pares: $3^4=81$.
+   - Primero, tercero y cuarto iguales; el segundo libre: $6\cdot6=36$.

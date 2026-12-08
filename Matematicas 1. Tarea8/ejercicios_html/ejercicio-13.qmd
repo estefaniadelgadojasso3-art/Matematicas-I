@@ -1,0 +1,3 @@
+# 13.
+
+Capitán y dos alternos con cargos distintos: $20\cdot\binom{19}{2}= 20\cdot\frac{19\cdot18}{2}=3420$.

@@ -1,0 +1,6 @@
+# 32.
+
+Principio del palomar:
+
+   - (a) $\lceil81/12\rceil=7$ nacidos en el mismo mes.
+   - (b) Hay 365 días posibles: $8\cdot365+1=2921$ personas garantizan que 9 compartan cumpleaños.

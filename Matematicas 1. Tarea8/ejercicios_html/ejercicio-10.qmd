@@ -1,0 +1,3 @@
+# 10.
+
+Los 3 primeros lugares se llenan con libros de matemáticas y los últimos 2 con ciencias de la computación: $P(7,3)P(6,2)=7\cdot6\cdot5\cdot6\cdot5=6300$.

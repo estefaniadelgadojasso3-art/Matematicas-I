@@ -1,0 +1,3 @@
+# 17.
+
+Ordenar 7 corredores sin empate: $7!=5040$.

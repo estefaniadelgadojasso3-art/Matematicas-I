@@ -1,0 +1,3 @@
+# 46.
+
+Sea R rock, P pop y J jazz. Por inclusión-exclusión, a quienes no les gusta ninguno son $1000-(212+377+124-102-68-35+16)=476$. Pop pero no jazz: $377-35=342$.

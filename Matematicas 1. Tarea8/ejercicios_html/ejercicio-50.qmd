@@ -1,0 +1,8 @@
+
+# 50.
+
+Alfabeto de cuatro letras (A,C,G,T), secuencia de longitud 22:
+
+   - (a) $4^{22}=17\,592\,186\,044\,416$.
+   - (b) Una mutación cambia una de 22 posiciones a una de las otras 3 letras: $22\cdot3=66$.
+   - (c) Dos posiciones distintas cambian, cada una a una de otras 3 letras: $\binom{22}{2}3^2=2079$.

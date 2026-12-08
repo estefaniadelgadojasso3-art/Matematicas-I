@@ -1,0 +1,6 @@
+# 33.
+
+En el peor caso:
+
+   - (a) Se sacan primero las 6 rojas y luego 3 azules: **9** para asegurar 3 azules.
+   - (b) Se pueden sacar 2 rojas y 2 azules sin tener 3 del mismo color; la siguiente, **5**, lo garantiza.

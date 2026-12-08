@@ -1,0 +1,10 @@
+# 39.
+
+Del diagrama: solo $A=7$, solo $B=13$, solo $C=14$, solo $A\cap B=17$, solo $A\cap C=16$, solo $B\cap C=13$, $A\cap B\cap C=10$ y fuera de los tres conjuntos hay 5.
+
+   - $|A|=7+17+16+10=50$.
+   - $|B|=13+16+13+10=52$.
+   - $|C|=14+17+13+10=54$.
+   - $|U|=90+5=95$.
+   - $|\overline{A\cup B\cup C}|=5$.
+   - $|\overline{B\cup C}|=7+6=13$.

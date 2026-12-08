@@ -1,0 +1,3 @@
+# 11.
+
+ID de una letra y un dígito: $26\cdot10=260$ IDs; no alcanza para 3400 empleados. **No.**

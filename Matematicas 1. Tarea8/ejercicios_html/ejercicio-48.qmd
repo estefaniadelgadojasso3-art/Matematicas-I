@@ -1,0 +1,7 @@
+
+# 48.
+
+Funciones $j:\{0,1,2,3\}\to\{0,1,2,3\}$:
+
+   - (i) Inyectiva y $j(0)=3$: quedan 3 imágenes distintas para las otras 3 entradas, $3!=6$.
+   - (ii) Inyectiva y $j(0)\ne3$: hay 3 opciones para $j(0)$; asignadas, las imágenes de las otras entradas se pueden ordenar de $3!$ maneras. $3\cdot3!=18$.

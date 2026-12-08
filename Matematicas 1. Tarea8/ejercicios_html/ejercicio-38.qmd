@@ -1,0 +1,7 @@
+# 38.
+
+Hay 15 versos; 10 tienen verbo, 8 adjetivo y 6 ambos:
+
+   - Verbo pero no adjetivo: $10-6=4$.
+   - Adjetivo pero no verbo: $8-6=2$.
+   - Ninguno: $15-(10+8-6)=3$.

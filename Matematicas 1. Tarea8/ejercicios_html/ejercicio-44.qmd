@@ -1,0 +1,4 @@
+
+# 44.
+
+Matemáticas solamente: $31-3=28$. Filosofía solamente: $16-3=13$. En al menos una: $31+16-3=44$; en ninguna: $530-44=486$.

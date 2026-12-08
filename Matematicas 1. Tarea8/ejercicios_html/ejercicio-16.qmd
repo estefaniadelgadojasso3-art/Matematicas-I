@@ -1,0 +1,6 @@
+# 16.
+
+Canicas en línea:
+
+   - (a) Mismos colores indistinguibles: $\frac{14!}{3!6!5!}=168\,168$.
+   - (b) Todas distinguibles: $14!=87\,178\,291\,200$.

@@ -1,0 +1,4 @@
+
+# 42.
+
+$225+93-25=293$ clientes tienen iPhone o iPad.

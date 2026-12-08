@@ -1,0 +1,8 @@
+# 14.
+
+Entre 1000 y 9999 hay $9999-1000+1=9000$ enteros:
+
+   - (a) Múltiplos de 7: $\lfloor9999/7\rfloor-\lfloor999/7\rfloor=1428-142=1286$.
+   - (b) No múltiplos de 5 ni de 7: $9000-1800-1286+257=6171$.
+   - (c) Pares de cuatro cifras: $4500$.
+   - (d) Múltiplos de 5 o 7: $1800+1286-257=2829$.

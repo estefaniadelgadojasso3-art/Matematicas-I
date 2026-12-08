@@ -1,0 +1,3 @@
+# 6.
+
+En un torneo de eliminación, cada partido elimina a una persona; para que quede un campeón deben eliminarse $775-1=774$ jugadores. **774 partidos.**

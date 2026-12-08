@@ -1,0 +1,3 @@
+# 25.
+
+Nueve posiciones ocupadas por 15 jugadores: $P(15,9)=\frac{15!}{6!}=1\,816\,214\,400$ alineaciones. En una temporada de 190 juegos se usan $190\cdot9=1710$ turnos de alineación; se pueden jugar $\lfloor P(15,9)/190\rfloor=9\,559\,023$ temporadas completas sin repetir una alineación.

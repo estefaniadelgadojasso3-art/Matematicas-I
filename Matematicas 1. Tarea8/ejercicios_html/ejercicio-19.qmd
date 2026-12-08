@@ -1,0 +1,3 @@
+# 19.
+
+Hay $\binom{7}{2}=21$ parejas de equipos. Cada pareja juega 11 partidos, así que se necesitan $21\cdot11=231$ partidos.

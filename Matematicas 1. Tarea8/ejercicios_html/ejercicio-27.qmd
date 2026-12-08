@@ -1,0 +1,3 @@
+# 27.
+
+Elegir 3 amistades entre 13: $\binom{13}{3}=286$.

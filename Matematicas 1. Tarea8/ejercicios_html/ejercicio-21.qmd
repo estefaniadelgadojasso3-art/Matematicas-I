@@ -1,0 +1,3 @@
+# 21.
+
+Elegir qué 2 de las 5 personas se contratan: $\binom{5}{2}=10$.

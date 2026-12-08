@@ -1,0 +1,4 @@
+---
+# 30.
+
+Elegir 6 ingredientes distintos de 16: $\binom{16}{6}=8008$.

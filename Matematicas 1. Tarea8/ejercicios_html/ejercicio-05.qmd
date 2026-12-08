@@ -1,0 +1,3 @@
+# 5.
+
+Cada pregunta tiene dos opciones: $2^{15}=32\,768$.

@@ -1,0 +1,4 @@
+
+# 40.
+
+Por inclusión-exclusión, $|C\cup D|=|C|+|D|-|C\cap D|=345+213-148=410$ estudiantes.

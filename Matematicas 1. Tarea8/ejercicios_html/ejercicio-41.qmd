@@ -1,0 +1,4 @@
+
+# 41.
+
+$159+125-26=258$ personas tienen automóvil o bicicleta.

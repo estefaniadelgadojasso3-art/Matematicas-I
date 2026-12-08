@@ -1,0 +1,6 @@
+# 28.
+
+Elegir 3 impresoras de 47, de las que 6 son defectuosas:
+
+   - (a) $\binom{47}{3}=16\,215$.
+   - (b) Ninguna defectuosa: $\binom{41}{3}=10\,660$.

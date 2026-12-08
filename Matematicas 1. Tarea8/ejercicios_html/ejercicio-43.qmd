@@ -1,0 +1,4 @@
+
+# 43.
+
+Estudian al menos uno de los dos temas: $260+119-16=363$. Por tanto, ninguno: $1105-363=742$ biólogos.

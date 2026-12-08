@@ -1,0 +1,4 @@
+
+# 45.
+
+Para contar quienes tienen uno solo, se excluyen dos veces las 21 familias que tienen ambos: $89+205-2(21)=252$.
